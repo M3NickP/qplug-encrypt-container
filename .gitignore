@@ -1,0 +1,5 @@
+.DS_Store
+
+# Make sure to exclude any plugin files used for testing
+plugin/**/*.qplugx
+plugin/**/*.qplug
